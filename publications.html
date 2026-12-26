@@ -1,109 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Publications | Dr. Sisir Kumar Rajbongshi</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Journal papers, conference papers and invited lectures in fuzzy algebra, federated learning, machine learning and applied intelligent systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Noto+Serif+Bengali:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<style>
-body{font-family:Inter,sans-serif;background:#f4f7fb;margin:0;color:#222}
-header{background:linear-gradient(135deg,#0f3d5e,#1d6fa5);color:#fff;padding:50px 20px;text-align:center}
-header h1{margin:0;font-size:2.6rem}
-.container{max-width:1100px;margin:auto;padding:30px 20px}
-.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:25px}
-input{flex:1;padding:12px;border-radius:30px;border:1px solid #ccc}
-button{padding:10px 16px;border:none;border-radius:25px;background:#0f3d5e;color:#fff;font-weight:700;cursor:pointer}
-button.active{background:#d35400}
-.pub{background:#fff;padding:18px;border-radius:14px;margin-bottom:18px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.pub h3{margin:0 0 8px;color:#0f3d5e}
-.badge{display:inline-block;background:#1976d2;color:#fff;padding:4px 10px;border-radius:20px;font-size:.75rem;margin-top:8px}
-footer{text-align:center;padding:30px;background:#0f3d5e;color:#fff;margin-top:40px}
-</style>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-<header>
-<h1><i class="fa-solid fa-book-open-reader"></i> Research Publications</h1>
-<p>Dr. Sisir Kumar Rajbongshi</p>
-</header>
-
-<div class="container">
-
-<div class="controls">
-<input id="search" placeholder="Search publications...">
-<button class="active" data-filter="all">All</button>
-<button data-filter="journal">Journal</button>
-<button data-filter="conference">Conference</button>
-<button data-filter="scopus">Scopus</button>
-</div>
-
-<div id="list">
-
-<div class="pub" data-cat="journal scopus">
-<h3>SmartGuard: An Intelligent LPG Leakage Detection and Control System</h3>
-<p>International Journal of Engineering Trends and Technology.</p>
-<span class="badge">Scopus Indexed</span>
-</div>
-
-<div class="pub" data-cat="journal scopus">
-<h3>Fuzzy-based Augmentation of Federated Averaging for Enhanced Decentralized Machine Learning</h3>
-<p>International Journal on Recent and Innovation Trends in Computing and Communication.</p>
-<span class="badge">Scopus Indexed</span>
-</div>
-
-<div class="pub" data-cat="journal">
-<h3>A Comparative Analysis of Predictive Machine Learning Models on Student Mental Health Impact on Academic Outcomes</h3>
-<p>International Journal of Advances in Signal and Image Sciences.</p>
-</div>
-
-<div class="pub" data-cat="journal scopus">
-<h3>Special Fuzzy Boolean Ring</h3>
-<p>International Journal of Engineering Trends and Technology.</p>
-<span class="badge">Scopus Indexed</span>
-</div>
-
-<div class="pub" data-cat="conference">
-<h3>p-Adic Encoding of L-Fuzzy Sets for Sustainable Decision-Making in Uncertain Environments</h3>
-<p>International Conference on Frontiers in Science (ICFS-2025).</p>
-</div>
-
-<div class="pub" data-cat="conference">
-<h3>Some Theoretic Aspects of Fuzzy Subsets</h3>
-<p>NABSET-2023, Assam Don Bosco University.</p>
-</div>
-
-</div>
-
-</div>
-
-<footer>
-<p>Complete publication list is updated periodically.</p>
-<p><a href="index.html" style="color:white;">← Back to Home</a></p>
-</footer>
-
-<script>
-const search=document.getElementById('search');
-const pubs=[...document.querySelectorAll('.pub')];
-let filter='all';
-document.querySelectorAll('button').forEach(b=>{
- b.onclick=()=>{
-   document.querySelectorAll('button').forEach(x=>x.classList.remove('active'));
-   b.classList.add('active');
-   filter=b.dataset.filter;
-   update();
- };
-});
-search.oninput=update;
-function update(){
- const q=search.value.toLowerCase();
- pubs.forEach(p=>{
-   const okFilter=filter==='all'||p.dataset.cat.includes(filter);
-   const okSearch=p.innerText.toLowerCase().includes(q);
-   p.style.display=(okFilter&&okSearch)?'block':'none';
- });
-}
-</script>
-
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="nav">
+<a class="brand" href="index.html" aria-label="Home"><span class="brand-mark">SKR</span><span>Dr. S. K. Rajbongshi</span></a>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="research.html">Research</a><a class=active href="publications.html">Publications</a><a href="books.html">Books</a><a href="patent.html">Patents &amp; Designs</a><a href="awards.html">Recognition</a><a href="teaching.html">Teaching</a><a href="resources.html">Resources</a><a href="index.html#contact">Contact</a></div>
+<div style="display:flex;gap:.5rem"><button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+<button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+</div></div>
+<header class="page-hero"><div class="container"><div class="crumbs"><a href="index.html">Home</a> / Publications</div><p class="kicker">Papers &amp; talks</p><h1>Publications</h1><p>Journal papers, conference papers and invited lectures in fuzzy algebra, federated learning, machine learning and applied intelligent systems.</p></div></header>
+<main class="container" id="main" style="padding-top:2.4rem">
+<p class="lead" style="margin-bottom:1.4rem">Thirteen journal papers, newest first. Each link opens the first page of the paper, so readers can check the journal and the record. For citations see <a href="https://scholar.google.com/citations?user=FnEacOIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://orcid.org/0000-0003-1874-6882" target="_blank" rel="noopener">ORCID</a>.</p><div class="rows"><div class="row"><div class="l"><span class="num">2026</span><div><h3>Fuzzy Soft Sets for Stroke Risk Feature Selection: Age-Adjusted Ranking, Clinical Validity and Robustness to Severe Class Imbalance</h3><p>International Journal of Computer Techniques (IJCT), Vol. 13, pp. 1–14 · Sole author</p></div></div><a class="doc" href="docs/papers/stroke-risk-fuzzy-soft-sets-ijct-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2026</span><div><h3>A Comparative Analysis of Predictive Machine Learning Models on Student Mental Health Impact on Academic Outcomes</h3><p>International Journal of Advances in Signal and Image Sciences, Vol. 12, pp. 924–932 · Joint author</p></div></div><a class="doc" href="docs/papers/student-mental-health-ijasis-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2024</span><div><h3>SmartGuard: An Intelligent LPG Leakage Detection and Control System</h3><p>International Journal of Engineering Trends and Technology, Vol. 72, pp. 265–272 · Joint author</p></div></div><a class="doc" href="docs/papers/smartguard-lpg-ijett-2024.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>Fuzzy-based Augmentation of Federated Averaging for Enhanced Decentralized Machine Learning</h3><p>International Journal on Recent and Innovation Trends in Computing and Communication, Vol. 11, pp. 1032–1038</p></div></div><a class="doc" href="docs/papers/fuzzy-federated-averaging-ijritcc-2023.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>A Comprehensive Study on State-of-Art Learning Algorithms in Emotion Recognition</h3><p>International Journal on Recent and Innovation Trends in Computing and Communication, Vol. 11</p></div></div><a class="doc" href="docs/papers/emotion-recognition-ijritcc-2023.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>On Some Theoretic Aspects of Fuzzy Subsets</h3><p>International Journal for Research in Applied Science and Engineering Technology (IJRASET), Vol. 11, pp. 29–33 · First and corresponding author</p></div></div><a class="doc" href="docs/papers/ijraset-2023-first-pages.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2022</span><div><h3>Unveiling the Tapestry: Federated Learning Challenges and Opportunities in the Indian Educational Landscape</h3><p>Mathematical Statistician and Engineering Applications, Vol. 71, pp. 747–762</p></div></div><a class="doc" href="docs/papers/federated-learning-india-msea-2022.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2017</span><div><h3>Special Fuzzy Boolean Ring</h3><p>International Journal of Engineering Trends and Technology (IJETT), Vol. 43, pp. 398–400 · First and corresponding author</p></div></div><a class="doc" href="docs/papers/special-fuzzy-boolean-ring-ijett-2017.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2014</span><div><h3>Representation of Fuzzy Boolean Algebra by the Internal Product of Two Fuzzy Boolean Algebras</h3><p>International Journal of Mathematical Archive, Vol. 5(1), pp. 12–20</p></div></div><a class="doc" href="docs/papers/fuzzy-boolean-internal-product-ijma-2014.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>Some Properties of Fuzzy Boolean Algebra</h3><p>International Journal of Engineering Research &amp; Technology (IJERT), Vol. 2, Issue 10</p></div></div><a class="doc" href="docs/papers/fuzzy-boolean-properties-ijert-2013.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>Fuzzy Boolean Algebras of a Finite Set</h3><p>International Journal of Advanced Research in Computer Science and Software Engineering, Vol. 3, Issue 7</p></div></div><a class="doc" href="docs/papers/fuzzy-boolean-algebras-finite-set-ijarcsse-2013.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>An Introduction to a Family of Fuzzy Subsets forming Boolean Algebra</h3><p>International Journal of Computer Applications, Vol. 68(24) · with D. Talukdar</p></div></div><a class="doc" href="docs/papers/family-fuzzy-subsets-boolean-ijca-2013.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>An Alternative Technique of Selecting the Initial Cluster Centres in k-means</h3><p>International Journal of Computer Applications, Vol. 67(7)</p></div></div><a class="doc" href="docs/papers/initial-cluster-kmeans-ijca-2013.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> First page</a></div></div><h2 class="subhead">Conference papers and invited lectures</h2><div class="rows"><div class="row"><div class="l"><span class="num">2026</span><div><h3>Beyond the Threshold: An Explainable Fuzzy Soft Set Framework for Academic Risk Profiling in Rural Higher Education</h3><p>National Conference on Multidisciplinary Research in Science, Engineering and Social Sciences, PDUAM Amjonga (4 December 2026) · Paper presented</p></div></div><a class="doc" href="docs/certificates/pduam-conference-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2026</span><div><h3>Computer Education till Patenting</h3><p>Invited lecture as resource person, IQAC with Computer Education Centre, B P Chaliha College, Nagarbera, Kamrup (26 November 2026) · Letter of appreciation</p></div></div><a class="doc" href="docs/certificates/bp-chaliha-lecture-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2025</span><div><h3>p-Adic Encoding of L-Fuzzy Sets for Sustainable Decision-Making in Uncertain Environments</h3><p>International Conference on Frontiers in Science (ICFS-2025), Krishnagar Government College, West Bengal (10 September 2025) · Paper presented</p></div></div><a class="doc" href="docs/certificates/padic-paper-presentation-krishnanagar.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>On Some Theoretic Aspects of Fuzzy Subsets</h3><p>2nd International Conference on Convergence of Interdisciplinary Science (25 February 2023) · Paper presented</p></div></div><a class="doc" href="docs/certificates/icc-convergence-2023.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>Expert talk on research methodology</h3><p>Department of Computer Applications, School of Technology, Assam Don Bosco University (23 March 2023) · Invited lecture</p></div></div><a class="doc" href="docs/certificates/adbu-expert-talk-2023.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2023</span><div><h3>On Some Theoretic Aspects of Fuzzy Subsets</h3><p>NABSET-2023, School of Technology, Assam Don Bosco University (24 February 2023) · Paper presented</p></div></div><a class="doc" href="docs/certificates/nabset-2023-adbu.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2020</span><div><h3>On Product of Special Fuzzy Groupoids</h3><p>National Conference on Advanced Mathematical and Applied Sciences, Bodoland University (1 July 2020, online) · Poster presented</p></div></div><a class="doc" href="docs/certificates/ncamas-2020-bodoland.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2018</span><div><h3>Some Aspects of Special Fuzzy Power Set</h3><p>National Conference on Recent Advances in Science and Technology (NCRAST-2018), Assam Science and Technology University, Guwahati (15 March 2018) · Paper presented</p></div></div><a class="doc" href="docs/certificates/ncrast-2018-astu.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2016</span><div><h3>Invited talk / paper</h3><p>National Conference on Advances in Mathematical Sciences, Department of Mathematics, Gauhati University (22–23 December 2016)</p></div></div><a class="doc" href="docs/certificates/ncams-2016-gauhati-university.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2015</span><div><h3>Some Aspects of Special Fuzzy Boolean Algebra</h3><p>International Conference on Frontiers in Mathematics (ICFM-2015), Gauhati University, Guwahati (26–28 March 2015) · Paper presented</p></div></div><a class="doc" href="docs/certificates/icfm-2015-gauhati-university.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2014</span><div><h3>The Complement Laws for the Fuzzy Subsets of a Finite Set</h3><p>UGC-sponsored National Seminar on Recent Trends in Mathematical Economics, Lakhimpur Girls' College (29–30 August 2014) · Paper presented</p></div></div><a class="doc" href="docs/certificates/seminar-2014-lakhimpur.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>Representation of Fuzzy Boolean Algebra by the Internal Product of Two Fuzzy Boolean Algebras</h3><p>National Conference on Mathematics commemorating Srinivasa Ramanujan, GIMT Guwahati (23 December 2013) · Paper presented</p></div></div><a class="doc" href="docs/certificates/ncm-2013-gimt.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div><div class="row"><div class="l"><span class="num">2013</span><div><h3>An Introduction to a Family of Fuzzy Subsets forming Boolean Algebra</h3><p>National Conference on Pure and Applied Mathematics (NCPAM-2013), Royal School of Engineering and Technology, Guwahati (9–10 May 2013) · Paper presented</p></div></div><a class="doc" href="docs/certificates/ncpam-2013-royal-school.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Certificate</a></div></div>
+</main>
+<footer><p>&copy; 2026 Dr. Sisir Kumar Rajbongshi. All rights reserved.</p><p>Research · Teaching · Innovation</p></footer>
+<script src="assets/site.js"></script>
+</body></html>
